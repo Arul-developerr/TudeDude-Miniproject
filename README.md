@@ -16,19 +16,8 @@ A sleek, modern front-end UI for a premium e-commerce sneaker store. Designed wi
 
 ## Tech Stack
 * **HTML5:** Semantic structure and accessible layout.
-* **CSS3:** Advanced styling, Flexbox, Grid, custom scrollbars, glassmorphism, and `@keyframes` animations.
+* **CSS3:** Advanced styling, Flexbox, Grid
 * **Material Icons:** Lightweight icon integration for UI elements.
-
-## Project Structure
-text
-
-thala-7-sneakers
-├── index.html        # Main landing page
-├── product.html      # Product details and variations
-├── shopping.html     # Shopping cart and order summary
-├── payment.html      # Checkout and payment forms
-├── style.css         # Main stylesheet (animations, styling & media queries)
-└── images/           # Local product and UI image assets
 
 ## How to Run
 1. Extract the `.zip` folder.

@@ -10,7 +10,7 @@ body{
 }
 
 .body{
-    overflow-x: hidden;
+    overflow: hidden;
 
     background-image: url('/images/25097.jpg');
     background-position: center;
@@ -344,7 +344,7 @@ body{
 }
 .foot2{
     /* padding: 30px 0; */
-    margin-top: 50px;
+    margin-top: 4px;
 
 }
 .foot2-img{
@@ -359,7 +359,7 @@ body{
     background-color: rgb(194, 240, 240);
     border: none;
     border-radius: 12px;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 10px 20px rgba(0, 0, 0,1 0.15);
 }
 
 .foot2-imgs img{
@@ -573,6 +573,9 @@ body{
     height: 50px;
     margin-top: 18px;
 }
+.hero4{
+    margin-top: 100px;
+}
 
 .head4{
     min-height: 100vh;
@@ -600,20 +603,20 @@ body{
 .hero4-left{
     background-color: #ffffff;
     border-radius: 12px;
-    padding: 30px 70px;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    padding: 30px 40px;
+    /* box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); */
 
 }
 .hero4-left h3{
     font-size: 1.2rem;
-    margin-bottom: 1.5rem;
+    margin-bottom: 0.5rem;
     color: var(--font-family);
 }
 
 .hero4-left h1{
     font-size: 1.5rem;
     font-weight: 550;
-    margin-bottom: 16px;
+    margin-bottom: 10px;
 }
 .mail{
     display: flex;
@@ -621,7 +624,7 @@ body{
 }
 .mail label{
     font-size: 0.85rem;
-    margin-bottom: 0.5rem;
+    margin-bottom: 5px;
 }
 
 .mail input{
@@ -630,7 +633,7 @@ body{
     border-radius: 8px;
     border: none;
     background-color: #f7f1f1;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
 }
 
 .mail input:focus{
@@ -640,6 +643,7 @@ body{
 
 .pay4 .pay4-h2{
     font-size: 1.2rem;
+    margin-bottom: -5px;
 }
 
 .bord{
@@ -648,14 +652,13 @@ body{
     padding: 2px 30px;
     margin-right: 20px;
     margin-top: 20px;
-    margin-bottom: 60px;
 }
 
 .cards{
     display: flex;
     gap: 40px;
-    margin-top: 20px;
-    margin-bottom: 40px;
+    margin-top: 5px;
+    margin-bottom:5px;
 }
 
 .card{
@@ -747,17 +750,17 @@ body{
 
 .hero4-right h1{
     text-align: center;
-    margin-top: 120px;
+    margin-top: 26px;
     margin-bottom: 40px;
 }
 
 .right-cont{
     background-color: #ffffff;
-    padding: 20px 30px;
+    padding: 20px 10px;
     width: 60%;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-    /* align-items: center; */
     margin-left: 22%;
+    border-radius: 10px;
 }
 
 .order1 h3{
@@ -827,113 +830,7 @@ body{
     margin-top: 18px;
 }
 
-.hero-sec, .hero2-head, .hero3-content, .hero4-content {
-    animation: slideInUp 0.8s ease-out forwards;
-}
-
-@keyframes slideInUp {
-    from {
-        opacity: 0;
-        transform: translateY(30px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-
-
-.logo h1 {
-    font-size: 2.2rem;
-    background: linear-gradient(45deg, #F48000, blueviolet, #007bff, #F48000);
-    background-size: 300% 300%;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    animation: gradientShift 6s ease infinite;
-    cursor: pointer;
-}
-
-@keyframes gradientShift {
-    0%{
-        background-position: 0% 50%; 
-    }
-    50%{
-        background-position: 100% 50%; 
-    }
-    100%{
-        background-position: 0% 50%; 
-    }
-}
-
-.hero-right img, .hero2-left img {
-    animation: floatShoe 6s ease-in-out infinite;
-}
-
-@keyframes floatShoe {
-    0%{
-        transform: translateY(0px) rotate(0deg); 
-    }
-    50%{ 
-    transform: translateY(-20px) rotate(2deg); 
-}
-    100% { transform: translateY(0px) rotate(0deg); }
-}
-
-.shop, .cart-btn, .btn-pay, .bt-pay {
-    transition: all 0.5s;
-}
-
-.shop:hover, .cart-btn:hover, .btn-pay:hover, .bt-pay:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 20px rgba(244, 128, 0, 0.4);
-    background-color: #ff9800;
-}
-
-.nav-items a {
-    position: relative;
-    display: inline-block;
-}
-
-.nav-items a::after {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 2px;
-    display: block;
-    margin-top: 5px;
-    right: 0;
-    background: #F48000;
-    transition: width 0.3s ease;
-    -webkit-transition: width 0.3s ease;
-}
-
-.nav-items a:hover::after {
-    width: 100%;
-    left: 0;
-    background: blueviolet;
-}
-
-.card {
-    transition: all 0.3s ease;
-    cursor: pointer;
-}
-
-.card:hover {
-    border-color: #007bff;
-    transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.2);
-}
-
-.foot2-imgs {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    cursor: pointer;
-}
-
-.foot2-imgs:hover {
-    transform: scale(1.1) translateY(-10px);
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
-    border: 2px solid #F48000;
+.shop{
+    overflow: hidden;
 }
 
